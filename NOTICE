@@ -1,0 +1,6 @@
+TokenTracker
+Copyright (c) TokenTracker contributors
+Upstream: https://github.com/xiufengsun/TokenTracker
+License: MIT (see LICENSE)
+
+This repository packages the official upstream Windows x64 portable zip with a signed StarCodeDev auto-updater wrapper. Upstream code is unmodified.
