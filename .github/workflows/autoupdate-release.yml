@@ -30,7 +30,7 @@ jobs:
       TOOL_NAME: 'TokenTracker'
       REPOSITORY: 'CodeCoreLab/tokentracker'
       ASSET_PREFIX: 'tokentracker'
-      PUBLIC_KEY: 'TA4fLomOLsbL+8WvTPvY0tzGpS7mZx4oFeQ0yR2yHqE='
+      PUBLIC_KEY: 'qxD7yKCswd7EtBW2T5hNKgF19Wi2CogcjGX21gsAT9Y='
     steps:
       - uses: actions/checkout@v4
       - uses: actions/checkout@v4
